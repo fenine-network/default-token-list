@@ -1,0 +1,66 @@
+[
+  {
+    "chainId": 920,
+    "address": "0x6F895942C4C6B557aBA977903e0efB341Bc7483A",
+    "name": "Wrapped Fenine",
+    "symbol": "WFEN",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/WETH/logo.png"
+  },
+  {
+    "chainId": 920,
+    "address": "0xd356EDe013ba3D969C0E83A0d944975E713D7202",
+    "name": "Wagyu",
+    "symbol": "WAG",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/DAI/logo.svg"
+  },
+  {
+    "chainId": 920,
+    "address": "0x798FcB48fcf6D76E9c453a0F6efC97Cd34e5C6f3",
+    "name": "Sqlite",
+    "symbol": "SQLC",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/SQT/logo.svg"
+  },
+  {
+    "chainId": 920,
+    "address": "0xD39710f233b10A23b71BbA82Da0C08a15BE9AD24",
+    "name": "Clawerc",
+    "symbol": "LR",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/LINK/logo.png"
+  },
+  {
+    "chainId": 920,
+    "address": "0x92d21aF7c9612B392b15Aaf0A8046DD2cC457ef1",
+    "name": "Gnosis",
+    "symbol": "GNO",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/SNX/logo.png"
+  },
+  {
+    "chainId": 920,
+    "address": "0x84F34a5ADBd0E5D122241EE14c8d2420aDb09627",
+    "name": "Uniswap",
+    "symbol": "UNI",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/UNI/logo.png"
+  },
+  {
+    "chainId": 920,
+    "address": "0xfb1D2d41EE9CD153e3CaE3F5a3c6D5870b2dc20d",
+    "name": "Dai Stablecoin",
+    "symbol": "DAI",
+    "decimals": 18,
+    "logoURI": "https://ethereum-optimism.github.io/data/DAI/logo.svg"
+  },
+  {
+    "chainId": 920,
+    "address": "0x09F7D800848E6c6e3F1E404Df9AEfe070C642bA4",
+    "name": "USD Coin (Bridged)",
+    "symbol": "USDC.e",
+    "decimals": 6,
+    "logoURI": "https://ethereum-optimism.github.io/data/USDC/logo.png"
+  }
+]
